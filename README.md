@@ -59,15 +59,16 @@ salvo quando formalmente informado.
 Para baixar e instalar o AMS SpeedTest Control, execute:
 
 ```bash
+sudo apt update
+sudo apt install curl
 curl -fsSL https://github.com/adrianomedina-amssoft/amssoft-speedtest-control/releases/latest/download/install.sh | sudo bash
 ```
 
 ## Requisitos
 
-- VM ou servidor com Debian 12 `amd64`;
+- VM ou servidor com Debian 12;
 - acesso `root` ou `sudo` para a instalação;
-- conexão HTTPS com o GitHub e com o serviço de licenciamento;
-- licença comercial válida para liberar as operações e os medidores.
+- conexão com a internet;
 
 ## Primeiro acesso
 
