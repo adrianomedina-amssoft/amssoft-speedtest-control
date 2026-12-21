@@ -330,6 +330,10 @@ main() {
     if ! existing_installation; then
         prepare_initial_admin_cidr
     fi
+    local authorization_state=/var/lib/ams-speedtest-control-privileged/license-authorization-state.json
+    if [[ -e "$authorization_state" ]] && grep -Eq '"use_access"[[:space:]]*:[[:space:]]*"(permanent|trial)"' "$authorization_state"; then
+        fail "Use o painel para atualizar ou recuperar a versão autorizada desta instalação."
+    fi
     [[ -n "$VERSION" ]] || VERSION="$(detect_latest_version)"
     validate_version "$VERSION"
 
