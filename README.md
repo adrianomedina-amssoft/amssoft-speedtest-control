@@ -60,7 +60,7 @@ Para baixar e instalar o AMS SpeedTest Control, execute:
 
 ```bash
 sudo apt update
-apt install curl
+sudo apt install curl
 curl -fsSL https://github.com/adrianomedina-amssoft/amssoft-speedtest-control/releases/latest/download/install.sh | sudo bash
 ```
 
